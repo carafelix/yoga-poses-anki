@@ -1,0 +1,9 @@
+{
+  "tasks": {
+    "build": "deno -A src/genDeck.ts"
+  },
+  "imports": {
+    "@nobody/genanki-deno": "jsr:@nobody/genanki-deno@^0.1.9",
+    "@std/assert": "jsr:@std/assert@1"
+  }
+}
